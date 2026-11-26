@@ -1,0 +1,12 @@
+langchain
+dotenv
+ipykernel
+langchain-community
+langchain-openai
+langchain-huggingface
+chromadb
+faiss-cpu
+wikipedia
+youtube-transcript-api
+langchain-groq
+fastapi
